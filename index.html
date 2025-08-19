@@ -3,17 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>เกมจับคู่ภาพ</title>
+    <title>เกมการเรียนรู้: อุปกรณ์เครือข่าย</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>เกมจับคู่ภาพ</h1>
-    <div class="game-controls">
-        <button id="reset-btn">เริ่มใหม่</button>
+    <h1>เกมจับคู่อุปกรณ์เครือข่าย</h1>
+    <div class="game-info">
+        <p>คะแนน: <span id="score">0</span></p>
     </div>
     <div class="game-container">
         <div class="game-board" id="game-board"></div>
     </div>
+    <div class="game-controls">
+        <button id="reset-btn">เริ่มใหม่</button>
+    </div>
+
+    <!-- Modal for displaying device info -->
+    <div id="info-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="Device Image">
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <!-- Quiz Container -->
+    <div id="quiz-container" class="hidden">
+        <h2>แบบทดสอบความรู้</h2>
+        <div id="quiz-question"></div>
+        <div id="quiz-answers"></div>
+        <button id="quiz-submit-btn">ส่งคำตอบ</button>
+        <div id="quiz-result"></div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
